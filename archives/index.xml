@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Archives on simplog</title>
-		<link>http://localhost:1313/archives/</link>
+		<link>https://yirenchuanmu.github.io/archives/</link>
 		<description>Recent content in Archives on simplog</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -14,19 +14,19 @@
 		
 			<lastBuildDate>Mon, 11 Mar 2019 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/archives/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://yirenchuanmu.github.io/archives/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>2019</title>
-				<link>http://localhost:1313/archives/2019/</link>
+				<link>https://yirenchuanmu.github.io/archives/2019/</link>
 				<pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/archives/2019/</guid>
+				<guid>https://yirenchuanmu.github.io/archives/2019/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>2019-03</title>
-				<link>http://localhost:1313/archives/2019-03/</link>
+				<link>https://yirenchuanmu.github.io/archives/2019-03/</link>
 				<pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/archives/2019-03/</guid>
+				<guid>https://yirenchuanmu.github.io/archives/2019-03/</guid>
 				<description></description>
 			</item>
 	</channel>
